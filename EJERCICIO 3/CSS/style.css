@@ -1,0 +1,109 @@
+*{
+    
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+header{
+
+    background-color: #ffc3dd;
+}
+
+
+.titan-one-regular {
+  font-family: "Titan One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px;
+    padding-bottom: 60px;
+    background-color: #ffc3dd;
+    
+}
+
+.rojo{
+
+    background-color: red;
+    margin-left: 20px;
+    text-align: center;
+    border-radius: 15px;
+    border: 2px solid gray;
+}
+
+.naranja{
+
+    background-color: orange;
+    margin-right: 20px;
+    text-align: center;
+    padding-bottom: 150px;
+    border-radius: 15px;
+    border: 2px solid gray;
+}
+
+.amarillo{
+
+    background-color: yellow;
+    margin-left: 20px;
+    text-align: center;
+    padding-bottom: 100px;
+    border-radius: 15px;
+    border: 2px solid gray;
+}
+
+.verde{
+
+    background-color: green;
+    margin-right: 20px;
+    text-align: center;
+    border-radius: 15px;
+    border: 2px solid gray;
+}
+
+h1{
+    padding-top: 20px;
+}
+
+p{
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #413e3e;
+}
+
+h2{
+    color: palevioletred;
+    text-align: center;
+    font-size: 50px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    
+}
+
+.boton{
+    background-color: blue;
+    color: white;
+    height: 30px;
+    width: 50px;
+    font-size: 15px;
+    margin-left: 500px;
+    border-radius: 5px;
+    position: relative;
+    display: block;
+    margin-top: -50px;
+    font-weight: bolder;
+}
+
+.boton1{
+    height: 30px;
+    width: 50px;
+    font-size: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    color: black;
+    font-weight: bolder;
+   
+} 
